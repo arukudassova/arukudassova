@@ -1,5 +1,5 @@
 ## Hi there!
-I'm into tech and creative solutions!
+I am into tech and creative solutions - currently working toward a B.S. in Computer Science and Environmental Science.
 
 <!--
 **arukudassova/arukudassova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
